@@ -1,0 +1,39 @@
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  z-index: $z-bottom-nav;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
+
+  @include desktop-up {
+    display: none;
+  }
+
+  &__item {
+    @include tap-target;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 4px;
+    font-size: 0.65rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    text-decoration: none;
+    transition: color $transition-fast;
+
+    &.is-active {
+      color: var(--color-accent);
+    }
+
+    svg {
+      flex-shrink: 0;
+    }
+  }
+}

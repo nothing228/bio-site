@@ -1,0 +1,58 @@
+@use 'variables' as *;
+
+@mixin mobile-only {
+  @media (max-width: #{$bp-tablet - 1px}) {
+    @content;
+  }
+}
+
+@mixin tablet-up {
+  @media (min-width: $bp-tablet) {
+    @content;
+  }
+}
+
+@mixin tablet-only {
+  @media (min-width: $bp-tablet) and (max-width: #{$bp-desktop - 1px}) {
+    @content;
+  }
+}
+
+@mixin desktop-up {
+  @media (min-width: $bp-desktop) {
+    @content;
+  }
+}
+
+@mixin hover-capable {
+  @media (hover: hover) and (pointer: fine) {
+    @content;
+  }
+}
+
+@mixin page-padding {
+  padding-left: $padding-mobile;
+  padding-right: $padding-mobile;
+
+  @include tablet-up {
+    padding-left: $padding-tablet;
+    padding-right: $padding-tablet;
+  }
+
+  @include desktop-up {
+    padding-left: $padding-desktop;
+    padding-right: $padding-desktop;
+  }
+}
+
+@mixin tap-target {
+  min-width: $min-tap;
+  min-height: $min-tap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin fluid-type($min, $preferred, $max) {
+  font-size: clamp(#{$min}, #{$preferred}, #{$max});
+}

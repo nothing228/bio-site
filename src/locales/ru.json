@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "home": "Главная",
+    "biography": "Биография",
+    "contact": "Контакты"
+  },
+  "home": {
+    "greeting": "Привет, я",
+    "name": "Абдувохидов Бехруз",
+    "role": "Junior-разработчик",
+    "typed": ["Изучаю Frontend в PROWEB", "Планирую Python в PROWEB", "Будущий Full-Stack", "Цель — крупные IT-компании"],
+    "subtitle": "Junior-разработчик: учу Frontend в PROWEB, далее планирую Python там же и иду к карьере full-stack в крупных компаниях.",
+    "cta": "Мои работы",
+    "ctaBio": "Моя история",
+    "scroll": "Прокрутите вниз"
+  },
+  "biography": {
+    "title": "Биография",
+    "subtitle": "Я junior-разработчик: сейчас учу Frontend в PROWEB, планирую Python там же и расту к full-stack в крупной IT-компании.",
+    "timeline": [
+      {
+        "year": "Цель",
+        "title": "Full-Stack в крупных компаниях",
+        "company": "Карьерная цель",
+        "description": "Моя главная цель — стать уверенным full-stack разработчиком и построить карьеру в крупных технологических компаниях, где можно учиться у сильных команд и создавать продукты масштаба."
+      },
+      {
+        "year": "Цель",
+        "title": "Изучить Python в PROWEB",
+        "company": "Следующий этап обучения",
+        "description": "После Frontend планирую учить Python в PROWEB: укрепить backend-навыки, логику и решение задач — важный шаг на пути к full-stack разработке."
+      },
+      {
+        "year": "Сейчас",
+        "title": "Изучаю Frontend",
+        "company": "Образовательный центр PROWEB",
+        "description": "Сейчас учу Frontend в PROWEB: HTML, CSS, JavaScript, адаптивную вёрстку и современные UI-практики — основа моего пути в разработке."
+      },
+      {
+        "year": "Сейчас",
+        "title": "Junior-разработчик",
+        "company": "Обучение и практика",
+        "description": "Работаю на junior-уровне: создаю сайты и приложения на HTML, CSS, JavaScript и React. Каждый день практикуюсь, улучшаю код и готовлюсь к реальным командным проектам."
+      },
+      {
+        "year": "Начало",
+        "title": "Начал путь в разработке",
+        "company": "Самообучение",
+        "description": "Открыл для себя программирование, изучил основы веба и решил расти шаг за шагом — от junior-проектов к профессиональной full-stack разработке."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Связаться",
+    "subtitle": "Есть идея проекта? Давайте создадим что-то потрясающее вместе.",
+    "form": {
+      "name": "Ваше имя",
+      "email": "Email",
+      "message": "Сообщение",
+      "submit": "Отправить",
+      "sending": "Отправка...",
+      "success": "Сообщение успешно отправлено!",
+      "errors": {
+        "nameRequired": "Укажите имя",
+        "nameMin": "Имя должно содержать минимум 2 символа",
+        "emailRequired": "Укажите email",
+        "emailInvalid": "Введите корректный email",
+        "messageRequired": "Введите сообщение",
+        "messageMin": "Сообщение должно содержать минимум 10 символов"
+      }
+    },
+    "projectsTitle": "Избранные проекты",
+    "projects": [
+      {
+        "title": "ShopVerse",
+        "description": "Современный интернет-магазин с чистым интерфейсом, фильтрами по категориям и адаптивными карточками товаров.",
+        "tags": ["React", "Node.js", "Vite"],
+        "link": "https://remarkable-conkies-59aaf7.netlify.app/"
+      },
+      {
+        "title": "ClothingStore",
+        "description": "Стильный сайт магазина одежды с витриной товаров, акциями и удобной навигацией.",
+        "tags": ["HTML", "CSS", "JS"],
+        "link": "https://nothing228.github.io/ClothingStore/"
+      },
+      {
+        "title": "dBurger",
+        "description": "Сайт бургер-бренда с меню, комбо-предложениями и структурой для онлайн-заказа.",
+        "tags": ["React", "JS", "CSS"],
+        "link": "https://nothing228.github.io/dBurger/"
+      },
+      {
+        "title": "TodoList",
+        "description": "Простой и удобный менеджер задач для добавления, выполнения и организации ежедневных дел.",
+        "tags": ["JS", "HTML", "CSS"],
+        "link": "https://auramonsterstairs.netlify.app/"
+      },
+      {
+        "title": "Porsche",
+        "description": "Премиальный сайт-витрина автомобилей с моделями, характеристиками и элегантной визуальной подачей.",
+        "tags": ["React", "JavaScript", "Vite.js"],
+        "link": "https://nothing228.github.io/porsche/"
+      },
+      {
+        "title": "PerfumeLine",
+        "description": "Элегантный каталог парфюмерии с коллекциями ароматов и минималистичным дизайном.",
+        "tags": ["HTML", "CSS"],
+        "link": "https://nothing228.github.io/perfume__media/"
+      }
+    ]
+  },
+  "footer": {
+    "rights": "Все права защищены.",
+    "built": "Создано на React & Vite"
+  },
+  "theme": {
+    "light": "Светлая тема",
+    "dark": "Тёмная тема"
+  },
+  "lang": {
+    "switch": "Сменить язык"
+  },
+  "backToTop": "Наверх",
+  "menu": {
+    "open": "Открыть меню",
+    "close": "Закрыть меню"
+  }
+}

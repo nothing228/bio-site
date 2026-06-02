@@ -1,0 +1,41 @@
+.theme-toggle {
+  @include tap-target;
+  position: relative;
+  width: 56px;
+  height: 30px;
+  padding: 0;
+  border-radius: 999px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+
+  &__track {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: color-mix(in srgb, var(--color-accent) 8%, var(--color-bg));
+  }
+
+  &__thumb {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    z-index: 1;
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+    color: #fff;
+    box-shadow: var(--shadow-sm);
+  }
+
+  @include hover-capable {
+    &:hover {
+      border-color: var(--color-accent);
+    }
+  }
+}

@@ -1,0 +1,131 @@
+.timeline {
+  list-style: none;
+  position: relative;
+  padding: 0;
+  margin: 0;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 11px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(
+      to bottom,
+      var(--gradient-start),
+      var(--gradient-end)
+    );
+    border-radius: 2px;
+
+    @include desktop-up {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+
+  &__item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 24px 1fr;
+    gap: 16px;
+    padding-bottom: 40px;
+
+    &:last-child {
+      padding-bottom: 0;
+    }
+
+    @include desktop-up {
+      grid-template-columns: 1fr 24px 1fr;
+      gap: 24px;
+
+      &:nth-child(odd) {
+        .timeline__content {
+          grid-column: 1;
+          grid-row: 1;
+          text-align: right;
+        }
+        .timeline__marker {
+          grid-column: 2;
+          grid-row: 1;
+        }
+      }
+
+      &:nth-child(even) {
+        .timeline__content {
+          grid-column: 3;
+          grid-row: 1;
+          text-align: left;
+        }
+        .timeline__marker {
+          grid-column: 2;
+          grid-row: 1;
+        }
+      }
+    }
+  }
+
+  &__marker {
+    grid-column: 1;
+    display: flex;
+    justify-content: center;
+    padding-top: 4px;
+
+    @include desktop-up {
+      grid-row: 1;
+      align-self: start;
+    }
+  }
+
+  &__dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+    box-shadow: 0 0 0 4px var(--color-bg);
+    position: relative;
+    z-index: 1;
+  }
+
+  &__content {
+    grid-column: 2;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: var(--shadow-sm);
+
+    @include tablet-up {
+      padding: 24px;
+    }
+  }
+
+  &__year {
+    display: inline-block;
+    font-family: $font-mono;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--color-accent);
+    margin-bottom: 8px;
+  }
+
+  &__title {
+    @include fluid-type(1rem, 3vw, 1.25rem);
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 4px;
+  }
+
+  &__company {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    margin-bottom: 12px;
+  }
+
+  &__desc {
+    font-size: clamp(0.875rem, 2vw, 0.95rem);
+    color: var(--color-text-muted);
+    line-height: 1.65;
+  }
+}

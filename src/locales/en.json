@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "home": "Home",
+    "biography": "Biography",
+    "contact": "Contact"
+  },
+  "home": {
+    "greeting": "Hello, I'm",
+    "name": "Abduvohidov Behruz",
+    "role": "Junior Developer",
+    "typed": ["Frontend Student at PROWEB", "Future Python at PROWEB", "Aspiring Full-Stack Developer", "Future Big Tech Engineer"],
+    "subtitle": "Junior developer studying Frontend at PROWEB, planning to learn Python there next, and aiming for a full-stack career at leading companies.",
+    "cta": "View My Work",
+    "ctaBio": "My Story",
+    "scroll": "Scroll to explore"
+  },
+  "biography": {
+    "title": "Biography",
+    "subtitle": "I'm a junior developer studying Frontend at PROWEB, planning to learn Python there next, and growing toward full-stack roles at major tech companies.",
+    "timeline": [
+      {
+        "year": "Goal",
+        "title": "Full-Stack Developer at Top Companies",
+        "company": "Career Target",
+        "description": "My main goal is to become a confident full-stack developer and build a long-term career at large, innovative technology companies where I can learn from strong teams and ship products at scale."
+      },
+      {
+        "year": "Goal",
+        "title": "Learn Python at PROWEB",
+        "company": "Next Learning Step",
+        "description": "After Frontend, I plan to study Python at PROWEB to strengthen my backend skills, logic, and problem solving — an important step toward becoming a full-stack developer."
+      },
+      {
+        "year": "Present",
+        "title": "Frontend Student",
+        "company": "PROWEB Education Center",
+        "description": "I'm currently studying Frontend at PROWEB: HTML, CSS, JavaScript, responsive layouts, and modern UI practices that form the foundation of my developer journey."
+      },
+      {
+        "year": "Present",
+        "title": "Junior Developer",
+        "company": "Learning & Practice",
+        "description": "I work at a junior level, building websites and apps with HTML, CSS, JavaScript, and React. I practice every day, improve my code quality, and prepare for real team projects."
+      },
+      {
+        "year": "Beginning",
+        "title": "Started My Developer Journey",
+        "company": "Self-Learning",
+        "description": "I discovered programming, learned the basics of the web, and decided to grow step by step from junior projects toward professional full-stack development."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have a project in mind? Let's build something amazing together.",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "errors": {
+        "nameRequired": "Name is required",
+        "nameMin": "Name must be at least 2 characters",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Please enter a valid email",
+        "messageRequired": "Message is required",
+        "messageMin": "Message must be at least 10 characters"
+      }
+    },
+    "projectsTitle": "Featured Projects",
+    "projects": [
+      {
+        "title": "ShopVerse",
+        "description": "Modern online shopping website with clean UI, category filters, and responsive product cards.",
+        "tags": ["React", "Node.js", "Vite"],
+        "link": "https://remarkable-conkies-59aaf7.netlify.app/"
+      },
+      {
+        "title": "ClothingStore",
+        "description": "Stylish clothing store landing page with product sections, promotions, and smooth navigation.",
+        "tags": ["HTML", "CSS", "JS"],
+        "link": "https://nothing228.github.io/ClothingStore/"
+      },
+      {
+        "title": "dBurger",
+        "description": "Fast-food brand website for burger menus, special combos, and online order-ready layout.",
+        "tags": ["React", "JS", "CSS"],
+        "link": "https://nothing228.github.io/dBurger/"
+      },
+      {
+        "title": "TodoList",
+        "description": "Simple and useful task manager for adding, completing, and organizing daily goals.",
+        "tags": ["JS", "HTML", "CSS"],
+        "link": "https://auramonsterstairs.netlify.app/"
+      },
+      {
+        "title": "Porsche",
+        "description": "Premium car showcase website highlighting models, performance details, and elegant visuals.",
+        "tags": ["React", "JavaScript", "Vite.js"],
+        "link": "https://nothing228.github.io/porsche/"
+      },
+      {
+        "title": "PerfumeLine",
+        "description": "Elegant perfume catalog page featuring fragrance collections and minimal clean design.",
+        "tags": ["HTML", "CSS"],
+        "link": "https://nothing228.github.io/perfume__media/"
+      }
+    ]
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "built": "Built with React & Vite"
+  },
+  "theme": {
+    "light": "Switch to light mode",
+    "dark": "Switch to dark mode"
+  },
+  "lang": {
+    "switch": "Switch language"
+  },
+  "backToTop": "Back to top",
+  "menu": {
+    "open": "Open menu",
+    "close": "Close menu"
+  }
+}

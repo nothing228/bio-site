@@ -1,0 +1,80 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: $z-header;
+  background: var(--hero-overlay);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    max-width: 100%;
+  }
+
+  &__logo {
+    font-family: $font-mono;
+    font-weight: 700;
+    @include fluid-type(1rem, 2.5vw, 1.25rem);
+    color: var(--color-text);
+    text-decoration: none;
+    flex-shrink: 0;
+
+    &-bracket {
+      color: var(--color-accent);
+    }
+  }
+
+  &__nav {
+    display: none;
+
+    @include desktop-up {
+      display: block;
+    }
+  }
+
+  &__nav-list {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+  }
+
+  &__nav-link {
+    @include tap-target;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    text-decoration: none;
+    transition: color $transition-fast, background $transition-fast;
+
+    &.is-active {
+      color: var(--color-accent);
+      background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+    }
+
+    @include hover-capable {
+      &:hover {
+        color: var(--color-text);
+        background: var(--color-surface);
+      }
+    }
+  }
+
+  &__controls {
+    display: none;
+    align-items: center;
+    gap: 8px;
+
+    @include desktop-up {
+      display: flex;
+    }
+  }
+}

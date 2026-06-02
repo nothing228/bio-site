@@ -1,0 +1,41 @@
+.back-to-top {
+  @include tap-target;
+  position: fixed;
+  bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+  right: $padding-mobile;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+  color: #fff;
+  box-shadow: var(--shadow-md);
+  z-index: $z-back-to-top;
+  border: none;
+
+  @include tablet-up {
+    bottom: $padding-tablet;
+    right: $padding-tablet;
+  }
+
+  @include desktop-up {
+    bottom: $padding-desktop;
+    right: $padding-desktop;
+  }
+
+  @include hover-capable {
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+    }
+  }
+
+  svg {
+    display: block;
+  }
+}
+
+@include desktop-up {
+  .back-to-top {
+    bottom: $padding-desktop;
+  }
+}
